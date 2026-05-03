@@ -1,0 +1,23 @@
+[project]
+name = "s1-benchmark"
+version = "0.1.0"
+description = "Mesh-sequence rigging fit + chamfer evaluation benchmark"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.8.0",
+    "numpy>=2.0",
+    "h5py>=3.11",
+    "tqdm>=4.66",
+    "matplotlib>=3.8",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+
+[[tool.uv.index]]
+name     = "pytorch-cu128"
+url      = "https://download.pytorch.org/whl/cu128"
+explicit = true

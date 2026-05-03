@@ -1,0 +1,9 @@
+[submodule "ref/dt4d_evaluator"]
+	path = ref/dt4d_evaluator
+	url = https://github.com/Chenyang-Joe/dt4d_evaluator.git
+[submodule "ref/dt4d_optimizer"]
+	path = ref/dt4d_optimizer
+	url = https://github.com/Chenyang-Joe/dt4d_optimizer.git
+[submodule "ref/unirig"]
+	path = ref/unirig
+	url = https://github.com/VAST-AI-Research/UniRig.git

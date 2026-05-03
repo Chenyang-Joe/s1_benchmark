@@ -1,0 +1,55 @@
+{
+  "per_sequence": [
+    {
+      "num_frames": 101,
+      "l1": 0.026085343211889267,
+      "l2": 0.01782427541911602,
+      "chamfer_l1": 0.008005180396139622,
+      "chamfer_l2": 0.0001809392706491053,
+      "animal": "bear3EP",
+      "sequence": "bear3EP_Idle3"
+    },
+    {
+      "num_frames": 33,
+      "l1": 0.043668899685144424,
+      "l2": 0.032634247094392776,
+      "chamfer_l1": 0.014153978787362576,
+      "chamfer_l2": 0.0006388207548297942,
+      "animal": "bear3EP",
+      "sequence": "bear3EP_WalkforwardRM"
+    },
+    {
+      "num_frames": 33,
+      "l1": 0.05995874106884003,
+      "l2": 0.04445687681436539,
+      "chamfer_l1": 0.018930727615952492,
+      "chamfer_l2": 0.0011273177806288004,
+      "animal": "foxYSY",
+      "sequence": "foxYSY_Crouchforward"
+    },
+    {
+      "num_frames": 50,
+      "l1": 0.06625993549823761,
+      "l2": 0.04737107455730438,
+      "chamfer_l1": 0.017061948776245117,
+      "chamfer_l2": 0.0008438232471235096,
+      "animal": "raccoonVGG",
+      "sequence": "raccoonVGG_Sneak0"
+    },
+    {
+      "num_frames": 26,
+      "l1": 0.009997952729463577,
+      "l2": 0.006818507798016071,
+      "chamfer_l1": 0.003479102160781622,
+      "chamfer_l2": 4.90871025249362e-05,
+      "animal": "raccoonVGG",
+      "sequence": "raccoonVGG_Turn18"
+    }
+  ],
+  "summary": {
+    "l1": 0.04119417443871498,
+    "l2": 0.029820996336638927,
+    "chamfer_l1": 0.012326187547296285,
+    "chamfer_l2": 0.0005679976311512291
+  }
+}

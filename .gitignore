@@ -1,0 +1,7 @@
+# uv / venv
+.venv/
+__pycache__/
+*.pyc
+
+# results
+results/
