@@ -1,0 +1,3041 @@
+{
+  "config": {
+    "split": "val",
+    "n_animals": 25,
+    "n_samples_per_animal": 40,
+    "seed": 0,
+    "chosen_animals": [
+      "elephantLN0",
+      "foxYSY",
+      "rhinoDJ7S",
+      "deerA4K",
+      "deerSPL",
+      "bear84Q",
+      "foxWDFS",
+      "rabbit7L6",
+      "rabbitFKP",
+      "doggieMN5",
+      "bunnyQ",
+      "bear3EP",
+      "dragonQKS",
+      "procySTEM",
+      "bearVGG",
+      "foxZED",
+      "moose1DOG",
+      "deerFEL",
+      "bucksYJL",
+      "deerVMW",
+      "moose45D",
+      "moose6OK9",
+      "deerOMG",
+      "dragonOF2",
+      "rabbitJM6"
+    ],
+    "shard": 1,
+    "n_shards": 4
+  },
+  "per_motion": [
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 584
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 587
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 51
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 33
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 184
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 279
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 31
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 490
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Crouchback",
+      "motion_tgt": "foxYSY_Crouchback",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Crouchbackleft",
+      "motion_tgt": "foxYSY_Crouchbackleft",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_HiderotL",
+      "motion_tgt": "foxYSY_HiderotL",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_LieSleep",
+      "motion_tgt": "foxYSY_LieSleep",
+      "frame_tgt": 50
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_LieSleep",
+      "motion_tgt": "foxYSY_LieSleep",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_walkforwardRM",
+      "motion_tgt": "foxYSY_walkforwardRM",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_walkbackRM",
+      "motion_tgt": "foxYSY_walkbackRM",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Rotate90L",
+      "motion_tgt": "foxYSY_Rotate90L",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Attack3",
+      "motion_tgt": "foxYSY_Attack3",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Hide",
+      "motion_tgt": "foxYSY_Hide",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action2",
+      "motion_tgt": "rhinoDJ7S_action2",
+      "frame_tgt": 107
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action5",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action5",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action1",
+      "frame_tgt": 67
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action1",
+      "frame_tgt": 50
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action2",
+      "motion_tgt": "rhinoDJ7S_action2",
+      "frame_tgt": 59
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action1",
+      "frame_tgt": 36
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action5",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action2",
+      "motion_tgt": "rhinoDJ7S_action2",
+      "frame_tgt": 44
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action5",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_JumpTrotRM",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_JumpTrotRM",
+      "frame_tgt": 35
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_sleep",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 42
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_hitsimple",
+      "motion_tgt": "deerA4K_hitsimple",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_JumpTrotRM",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_sleep",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 78
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_sleep",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 56
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_sleep",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 56
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_JumpTrotRM",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_sleep",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 99
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Walk4",
+      "motion_tgt": "deerSPL_Walk4",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_Turn6",
+      "frame_tgt": 24
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Walk4",
+      "motion_tgt": "deerSPL_Walk4",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_WalkBack2",
+      "motion_tgt": "deerSPL_WalkBack2",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_WalkBack2",
+      "motion_tgt": "deerSPL_WalkBack2",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_Turn6",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_WalkBack2",
+      "motion_tgt": "deerSPL_WalkBack2",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Walk4",
+      "motion_tgt": "deerSPL_Walk4",
+      "frame_tgt": 6
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Walk4",
+      "motion_tgt": "deerSPL_Walk4",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_Turn6",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_RotateLeft",
+      "motion_tgt": "bear84Q_RotateLeft",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Death1",
+      "motion_tgt": "bear84Q_Death1",
+      "frame_tgt": 31
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Idle1",
+      "motion_tgt": "bear84Q_Idle1",
+      "frame_tgt": 88
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Death1",
+      "motion_tgt": "bear84Q_Death1",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Idle1",
+      "motion_tgt": "bear84Q_Idle1",
+      "frame_tgt": 69
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_AttacktrotRM",
+      "motion_tgt": "bear84Q_AttacktrotRM",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_SwimRotRRM",
+      "motion_tgt": "bear84Q_SwimRotRRM",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Death1",
+      "motion_tgt": "bear84Q_Death1",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Landing",
+      "motion_tgt": "bear84Q_Landing",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Death1",
+      "motion_tgt": "bear84Q_Death1",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Swim15",
+      "motion_tgt": "foxWDFS_Swim15",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Run0",
+      "motion_tgt": "foxWDFS_Run0",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Sleep2",
+      "motion_tgt": "foxWDFS_Sleep2",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Run2",
+      "motion_tgt": "foxWDFS_Run2",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Sleep2",
+      "motion_tgt": "foxWDFS_Sleep2",
+      "frame_tgt": 85
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Turn3",
+      "motion_tgt": "foxWDFS_Turn3",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Damaged1",
+      "motion_tgt": "foxWDFS_Damaged1",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Swim6",
+      "motion_tgt": "foxWDFS_Swim6",
+      "frame_tgt": 41
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Idles4",
+      "motion_tgt": "foxWDFS_Idles4",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Attacks1",
+      "motion_tgt": "foxWDFS_Attacks1",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_RotateR",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_RotateR",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_Hitmiddle",
+      "motion_tgt": "rabbit7L6_Hitmiddle",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_Hitmiddle",
+      "motion_tgt": "rabbit7L6_Hitmiddle",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_JumpupRM",
+      "motion_tgt": "rabbit7L6_JumpupRM",
+      "frame_tgt": 24
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_RotateR",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_RotateR",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_Death1",
+      "motion_tgt": "rabbit7L6_Death1",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_RotateR",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_Rotate180L",
+      "motion_tgt": "rabbit7L6_Rotate180L",
+      "frame_tgt": 33
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Sleep1",
+      "motion_tgt": "rabbitFKP_Sleep1",
+      "frame_tgt": 92
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Swim9",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 29
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Swim9",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Swim9",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Swim9",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Swim9",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 24
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Swim9",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Actions4",
+      "motion_tgt": "rabbitFKP_Actions4",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Idle3",
+      "motion_tgt": "rabbitFKP_Idle3",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Swim9",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 36
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_HiderotL",
+      "motion_tgt": "doggieMN5_HiderotL",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_runrightRM",
+      "motion_tgt": "doggieMN5_runrightRM",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_hitfront",
+      "motion_tgt": "doggieMN5_hitfront",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_idle3",
+      "motion_tgt": "doggieMN5_idle3",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_SwimBackleftRM",
+      "motion_tgt": "doggieMN5_SwimBackleftRM",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_Crouchright",
+      "motion_tgt": "doggieMN5_Crouchright",
+      "frame_tgt": 29
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_Attack3",
+      "motion_tgt": "doggieMN5_Attack3",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_hitfront",
+      "motion_tgt": "doggieMN5_hitfront",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_Rotate90L",
+      "motion_tgt": "doggieMN5_Rotate90L",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_SwimBackleftRM",
+      "motion_tgt": "doggieMN5_SwimBackleftRM",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Rotate180L",
+      "motion_tgt": "bunnyQ_Rotate180L",
+      "frame_tgt": 34
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_HiderotR",
+      "motion_tgt": "bunnyQ_HiderotR",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_JumpupRM",
+      "motion_tgt": "bunnyQ_JumpupRM",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Idle2",
+      "motion_tgt": "bunnyQ_Idle2",
+      "frame_tgt": 61
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Hitfront",
+      "motion_tgt": "bunnyQ_Hitfront",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_RotateL",
+      "motion_tgt": "bunnyQ_RotateL",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Rotate180L",
+      "motion_tgt": "bunnyQ_Rotate180L",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_JumpupRM",
+      "motion_tgt": "bunnyQ_JumpupRM",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Hide",
+      "motion_tgt": "bunnyQ_Hide",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Jump",
+      "motion_tgt": "bunnyQ_Jump",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Hitmiddle",
+      "motion_tgt": "bear3EP_Hitmiddle",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_WalkforwardRM",
+      "motion_tgt": "bear3EP_WalkforwardRM",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Jump",
+      "motion_tgt": "bear3EP_Jump",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Hitmiddle",
+      "motion_tgt": "bear3EP_Hitmiddle",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Hide",
+      "motion_tgt": "bear3EP_Hide",
+      "frame_tgt": 95
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Hide",
+      "motion_tgt": "bear3EP_Hide",
+      "frame_tgt": 111
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_CrouchbackRM",
+      "motion_tgt": "bear3EP_CrouchbackRM",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Idle3",
+      "motion_tgt": "bear3EP_Idle3",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_SwimIdleRM",
+      "motion_tgt": "bear3EP_SwimIdleRM",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_SwimIdleRM",
+      "motion_tgt": "bear3EP_SwimIdleRM",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act53",
+      "motion_tgt": "dragonQKS_act53",
+      "frame_tgt": 55
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act14",
+      "motion_tgt": "dragonQKS_act14",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act54",
+      "motion_tgt": "dragonQKS_act54",
+      "frame_tgt": 89
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act54",
+      "motion_tgt": "dragonQKS_act54",
+      "frame_tgt": 88
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act2",
+      "motion_tgt": "dragonQKS_act2",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act2",
+      "motion_tgt": "dragonQKS_act2",
+      "frame_tgt": 45
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 61
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act53",
+      "motion_tgt": "dragonQKS_act53",
+      "frame_tgt": 62
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Walk24",
+      "motion_tgt": "procySTEM_Walk24",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle4",
+      "motion_tgt": "procySTEM_Idle4",
+      "frame_tgt": 92
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle5",
+      "motion_tgt": "procySTEM_Idle5",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle5",
+      "motion_tgt": "procySTEM_Idle5",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_WalkBack4",
+      "motion_tgt": "procySTEM_WalkBack4",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle5",
+      "motion_tgt": "procySTEM_Idle5",
+      "frame_tgt": 46
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle11",
+      "motion_tgt": "procySTEM_Idle11",
+      "frame_tgt": 80
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_WalkBack4",
+      "motion_tgt": "procySTEM_WalkBack4",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_WalkBack4",
+      "motion_tgt": "procySTEM_WalkBack4",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Walk24",
+      "motion_tgt": "procySTEM_Walk24",
+      "frame_tgt": 60
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Death0",
+      "motion_tgt": "bearVGG_Death0",
+      "frame_tgt": 1
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Death0",
+      "motion_tgt": "bearVGG_Death0",
+      "frame_tgt": 6
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Turn3",
+      "motion_tgt": "bearVGG_Turn3",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Fall0",
+      "motion_tgt": "bearVGG_Fall0",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Death0",
+      "motion_tgt": "bearVGG_Death0",
+      "frame_tgt": 45
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Fall0",
+      "motion_tgt": "bearVGG_Fall0",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Turn3",
+      "motion_tgt": "bearVGG_Turn3",
+      "frame_tgt": 24
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Attack2",
+      "motion_tgt": "bearVGG_Attack2",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Attack2",
+      "motion_tgt": "bearVGG_Attack2",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Fall2",
+      "motion_tgt": "bearVGG_Fall2",
+      "frame_tgt": 34
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 25
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_eat1",
+      "motion_tgt": "foxZED_eat1",
+      "frame_tgt": 33
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchright",
+      "motion_tgt": "foxZED_Crouchright",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_eat1",
+      "motion_tgt": "foxZED_eat1",
+      "frame_tgt": 33
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchright",
+      "motion_tgt": "foxZED_Crouchright",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_walkrightRM",
+      "motion_tgt": "foxZED_walkrightRM",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_RotateRightRM",
+      "motion_tgt": "moose1DOG_RotateRightRM",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_hitfront",
+      "motion_tgt": "moose1DOG_hitfront",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_WalkleftRM",
+      "motion_tgt": "moose1DOG_WalkleftRM",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_hitfront",
+      "motion_tgt": "moose1DOG_hitfront",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_Attack3",
+      "motion_tgt": "moose1DOG_Attack3",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_Attack2",
+      "motion_tgt": "moose1DOG_Attack2",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_SwimrightRM",
+      "motion_tgt": "moose1DOG_SwimrightRM",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_TrotleftRM",
+      "motion_tgt": "moose1DOG_TrotleftRM",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_WalkbackRM",
+      "motion_tgt": "moose1DOG_WalkbackRM",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_TrotleftRM",
+      "motion_tgt": "moose1DOG_TrotleftRM",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_Attack3",
+      "motion_tgt": "deerFEL_Attack3",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_drink",
+      "motion_tgt": "deerFEL_drink",
+      "frame_tgt": 89
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_drink",
+      "motion_tgt": "deerFEL_drink",
+      "frame_tgt": 63
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_SwimrightRM",
+      "motion_tgt": "deerFEL_SwimrightRM",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_SwimrightRM",
+      "motion_tgt": "deerFEL_SwimrightRM",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_eat1",
+      "motion_tgt": "deerFEL_eat1",
+      "frame_tgt": 58
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_RotateRightRM",
+      "motion_tgt": "deerFEL_RotateRightRM",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_drink",
+      "motion_tgt": "deerFEL_drink",
+      "frame_tgt": 52
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_JumpTrotRM",
+      "motion_tgt": "deerFEL_JumpTrotRM",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_SwimrightRM",
+      "motion_tgt": "deerFEL_SwimrightRM",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_Actions1",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Run0",
+      "motion_tgt": "bucksYJL_Run0",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Idle7",
+      "motion_tgt": "bucksYJL_Idle7",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Idle7",
+      "motion_tgt": "bucksYJL_Idle7",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Swim9",
+      "motion_tgt": "bucksYJL_Swim9",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Swim9",
+      "motion_tgt": "bucksYJL_Swim9",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Run0",
+      "motion_tgt": "bucksYJL_Run0",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Run0",
+      "motion_tgt": "bucksYJL_Run0",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_DeathOpp4",
+      "motion_tgt": "bucksYJL_DeathOpp4",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Run0",
+      "motion_tgt": "bucksYJL_Run0",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_WalkhuntedRM",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_WalkhuntedRM",
+      "frame_tgt": 6
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_WalkhuntedRM",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_WalkhuntedRM",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_WalkbackRM",
+      "motion_tgt": "moose45D_WalkbackRM",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_RunforwardRM",
+      "motion_tgt": "moose45D_RunforwardRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_WalkbackRM",
+      "motion_tgt": "moose45D_WalkbackRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_JumpFlyRM",
+      "motion_tgt": "moose45D_JumpFlyRM",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_JumpFlyRM",
+      "motion_tgt": "moose45D_JumpFlyRM",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_hate",
+      "motion_tgt": "moose45D_hate",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_JumpFlyRM",
+      "motion_tgt": "moose45D_JumpFlyRM",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_SwimbackrightRM",
+      "motion_tgt": "moose45D_SwimbackrightRM",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_SwimforwardRM",
+      "motion_tgt": "moose45D_SwimforwardRM",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_WalkbackLRM",
+      "motion_tgt": "moose45D_WalkbackLRM",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_Attack2",
+      "motion_tgt": "moose6OK9_Attack2",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_Attack2",
+      "motion_tgt": "moose6OK9_Attack2",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_SwimRotLeftRM",
+      "motion_tgt": "moose6OK9_SwimRotLeftRM",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_JumpFlyIP",
+      "motion_tgt": "moose6OK9_JumpFlyIP",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_lie",
+      "motion_tgt": "moose6OK9_lie",
+      "frame_tgt": 89
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_RotateL90RM",
+      "motion_tgt": "moose6OK9_RotateL90RM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_Idle3",
+      "motion_tgt": "moose6OK9_Idle3",
+      "frame_tgt": 29
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_lie",
+      "motion_tgt": "moose6OK9_lie",
+      "frame_tgt": 96
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_SwimRotLeftRM",
+      "motion_tgt": "moose6OK9_SwimRotLeftRM",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_JumpFlyRM",
+      "motion_tgt": "moose6OK9_JumpFlyRM",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_SwimIdle",
+      "motion_tgt": "deerOMG_SwimIdle",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_JumpTrotRM",
+      "motion_tgt": "deerOMG_JumpTrotRM",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_hitback",
+      "motion_tgt": "deerOMG_hitback",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RunleftRM",
+      "motion_tgt": "deerOMG_RunleftRM",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RotateleftRM",
+      "motion_tgt": "deerOMG_RotateleftRM",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RotateleftRM",
+      "motion_tgt": "deerOMG_RotateleftRM",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RotateleftRM",
+      "motion_tgt": "deerOMG_RotateleftRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RunleftRM",
+      "motion_tgt": "deerOMG_RunleftRM",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RunleftRM",
+      "motion_tgt": "deerOMG_RunleftRM",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_hitback",
+      "motion_tgt": "deerOMG_hitback",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act11",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act30",
+      "motion_tgt": "dragonOF2_act30",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act57",
+      "motion_tgt": "dragonOF2_act57",
+      "frame_tgt": 84
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act11",
+      "frame_tgt": 39
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act11",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act57",
+      "motion_tgt": "dragonOF2_act57",
+      "frame_tgt": 58
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act57",
+      "motion_tgt": "dragonOF2_act57",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act23",
+      "motion_tgt": "dragonOF2_act23",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act11",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act23",
+      "motion_tgt": "dragonOF2_act23",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Idle5",
+      "motion_tgt": "rabbitJM6_Idle5",
+      "frame_tgt": 61
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Damaged4",
+      "motion_tgt": "rabbitJM6_Damaged4",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Damaged4",
+      "motion_tgt": "rabbitJM6_Damaged4",
+      "frame_tgt": 62
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Actions3",
+      "motion_tgt": "rabbitJM6_Actions3",
+      "frame_tgt": 56
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Actions3",
+      "motion_tgt": "rabbitJM6_Actions3",
+      "frame_tgt": 85
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Trot2",
+      "motion_tgt": "rabbitJM6_Trot2",
+      "frame_tgt": 1
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Actions3",
+      "motion_tgt": "rabbitJM6_Actions3",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Idle5",
+      "motion_tgt": "rabbitJM6_Idle5",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Actions3",
+      "motion_tgt": "rabbitJM6_Actions3",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Idle5",
+      "motion_tgt": "rabbitJM6_Idle5",
+      "frame_tgt": 67
+    }
+  ],
+  "cross_motion": [
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 34
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 464
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 97
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 37
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act3",
+      "motion_tgt": "elephantLN0_act4",
+      "frame_tgt": 103
+    },
+    {
+      "animal": "elephantLN0",
+      "motion_src": "elephantLN0_act4",
+      "motion_tgt": "elephantLN0_act3",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Crouchback",
+      "motion_tgt": "foxYSY_HiderotL",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_walkbackRM",
+      "motion_tgt": "foxYSY_Crouchback",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Attack3",
+      "motion_tgt": "foxYSY_walkrightRM",
+      "frame_tgt": 1
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_AttacktrotRM",
+      "motion_tgt": "foxYSY_hitmiddle",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_walkforwardRM",
+      "motion_tgt": "foxYSY_HiderotL",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Attack3",
+      "motion_tgt": "foxYSY_walkforwardRM",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Crouchbackleft",
+      "motion_tgt": "foxYSY_Attack3",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Attack3",
+      "motion_tgt": "foxYSY_Agression",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Agression",
+      "motion_tgt": "foxYSY_Rotate90L",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "foxYSY",
+      "motion_src": "foxYSY_Hide",
+      "motion_tgt": "foxYSY_HiderotL",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 53
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 35
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action5",
+      "motion_tgt": "rhinoDJ7S_action1",
+      "frame_tgt": 59
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action2",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action2",
+      "motion_tgt": "rhinoDJ7S_action5",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action1",
+      "motion_tgt": "rhinoDJ7S_action2",
+      "frame_tgt": 50
+    },
+    {
+      "animal": "rhinoDJ7S",
+      "motion_src": "rhinoDJ7S_action5",
+      "motion_tgt": "rhinoDJ7S_action1",
+      "frame_tgt": 68
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_hitsimple",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_hitsimple",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_hitsimple",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_hitsimple",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_hitsimple",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_sleep",
+      "motion_tgt": "deerA4K_JumpTrotRM",
+      "frame_tgt": 34
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_hitsimple",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 6
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_JumpTrotRM",
+      "motion_tgt": "deerA4K_sleep",
+      "frame_tgt": 6
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_hitsimple",
+      "motion_tgt": "deerA4K_JumpTrotRM",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "deerA4K",
+      "motion_src": "deerA4K_sleep",
+      "motion_tgt": "deerA4K_JumpTrotRM",
+      "frame_tgt": 33
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Attack6",
+      "motion_tgt": "deerSPL_Turn6",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_Actions2",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_Attack6",
+      "frame_tgt": 29
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_Attack6",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_WalkBack2",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_WalkBack2",
+      "motion_tgt": "deerSPL_Turn6",
+      "frame_tgt": 6
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_WalkBack2",
+      "motion_tgt": "deerSPL_Actions2",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Actions2",
+      "motion_tgt": "deerSPL_Turn6",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_WalkBack2",
+      "motion_tgt": "deerSPL_Walk4",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "deerSPL",
+      "motion_src": "deerSPL_Turn6",
+      "motion_tgt": "deerSPL_Walk4",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Idle1",
+      "motion_tgt": "bear84Q_RunrightRM",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_SwimRotRRM",
+      "motion_tgt": "bear84Q_attack2",
+      "frame_tgt": 24
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_HideRotL",
+      "motion_tgt": "bear84Q_RunrightRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Death1",
+      "motion_tgt": "bear84Q_SwimbackLRM",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Landing",
+      "motion_tgt": "bear84Q_SwimRotRRM",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_RunrightRM",
+      "motion_tgt": "bear84Q_Idle1",
+      "frame_tgt": 124
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_Idle1",
+      "motion_tgt": "bear84Q_RotateLeft",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_attack2",
+      "motion_tgt": "bear84Q_RunrightRM",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_AttackrunRM",
+      "motion_tgt": "bear84Q_SwimRotRRM",
+      "frame_tgt": 33
+    },
+    {
+      "animal": "bear84Q",
+      "motion_src": "bear84Q_RunrightRM",
+      "motion_tgt": "bear84Q_SwimRotRRM",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Actions3",
+      "motion_tgt": "foxWDFS_Sleep4",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Actions3",
+      "motion_tgt": "foxWDFS_Sleep2",
+      "frame_tgt": 93
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Swim6",
+      "motion_tgt": "foxWDFS_Turn0",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Run4",
+      "motion_tgt": "foxWDFS_Turn0",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Run2",
+      "motion_tgt": "foxWDFS_Damaged1",
+      "frame_tgt": 52
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Damaged1",
+      "motion_tgt": "foxWDFS_Run0",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Turn0",
+      "motion_tgt": "foxWDFS_Run0",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Damaged1",
+      "motion_tgt": "foxWDFS_Attacks1",
+      "frame_tgt": 34
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Swim15",
+      "motion_tgt": "foxWDFS_Run4",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "foxWDFS",
+      "motion_src": "foxWDFS_Attacks1",
+      "motion_tgt": "foxWDFS_Turn3",
+      "frame_tgt": 25
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_JumpdownRM",
+      "motion_tgt": "rabbit7L6_TrotRRM",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_JumpdownRM",
+      "motion_tgt": "rabbit7L6_Death1",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_JumpdownRM",
+      "motion_tgt": "rabbit7L6_RotateR",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_Eat",
+      "frame_tgt": 72
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_Rotate180L",
+      "motion_tgt": "rabbit7L6_JumpdownRM",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_Rotate180L",
+      "motion_tgt": "rabbit7L6_TrotRRM",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_JumpupRM",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_JumpupRM",
+      "motion_tgt": "rabbit7L6_Death1",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_TrotRRM",
+      "motion_tgt": "rabbit7L6_Rotate180L",
+      "frame_tgt": 46
+    },
+    {
+      "animal": "rabbit7L6",
+      "motion_src": "rabbit7L6_RotateR",
+      "motion_tgt": "rabbit7L6_Hitmiddle",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Sleep1",
+      "motion_tgt": "rabbitFKP_Actions4",
+      "frame_tgt": 39
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Actions4",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 45
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Actions4",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 39
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Idle3",
+      "motion_tgt": "rabbitFKP_Actions4",
+      "frame_tgt": 42
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Actions4",
+      "motion_tgt": "rabbitFKP_Sleep1",
+      "frame_tgt": 69
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Actions4",
+      "motion_tgt": "rabbitFKP_Idle3",
+      "frame_tgt": 94
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Idle3",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Idle3",
+      "motion_tgt": "rabbitFKP_Sleep1",
+      "frame_tgt": 87
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Actions4",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 45
+    },
+    {
+      "animal": "rabbitFKP",
+      "motion_src": "rabbitFKP_Actions4",
+      "motion_tgt": "rabbitFKP_Swim9",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_idle1",
+      "motion_tgt": "doggieMN5_hitfront",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_death1",
+      "motion_tgt": "doggieMN5_idle1",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_hitfront",
+      "motion_tgt": "doggieMN5_runrightRM",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_runrightRM",
+      "motion_tgt": "doggieMN5_HiderotL",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_HiderotL",
+      "motion_tgt": "doggieMN5_SwimBackleftRM",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_Crouchbackright",
+      "motion_tgt": "doggieMN5_runrightRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_runrightRM",
+      "motion_tgt": "doggieMN5_hitfront",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_idle1",
+      "motion_tgt": "doggieMN5_Crouchright",
+      "frame_tgt": 25
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_Attack3",
+      "motion_tgt": "doggieMN5_runrightRM",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "doggieMN5",
+      "motion_src": "doggieMN5_death1",
+      "motion_tgt": "doggieMN5_Rotate90L",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Attack1",
+      "motion_tgt": "bunnyQ_Hide",
+      "frame_tgt": 80
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Attack1",
+      "motion_tgt": "bunnyQ_Hitfront",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_JumpFlyRM",
+      "motion_tgt": "bunnyQ_HiderotR",
+      "frame_tgt": 0
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_JumpupRM",
+      "motion_tgt": "bunnyQ_Rotate180L",
+      "frame_tgt": 42
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_RotateL",
+      "motion_tgt": "bunnyQ_JumpFlyRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Drink",
+      "motion_tgt": "bunnyQ_RotateR",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_RotateR",
+      "motion_tgt": "bunnyQ_Drink",
+      "frame_tgt": 80
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_JumpdownRM",
+      "motion_tgt": "bunnyQ_Hitfront",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Idle2",
+      "motion_tgt": "bunnyQ_TrotRRM",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "bunnyQ",
+      "motion_src": "bunnyQ_Idle2",
+      "motion_tgt": "bunnyQ_HiderotR",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_RunrightRM",
+      "motion_tgt": "bear3EP_SwimIdleRM",
+      "frame_tgt": 31
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Hitmiddle",
+      "motion_tgt": "bear3EP_Idle3",
+      "frame_tgt": 64
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_RunrightRM",
+      "motion_tgt": "bear3EP_Hide",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_SwimrightRM",
+      "motion_tgt": "bear3EP_Hide",
+      "frame_tgt": 82
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_SwimrightRM",
+      "motion_tgt": "bear3EP_SwimIdleRM",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Jump",
+      "motion_tgt": "bear3EP_SwimIdleRM",
+      "frame_tgt": 38
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_Hide",
+      "motion_tgt": "bear3EP_HideRotR",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_SwimrightRM",
+      "motion_tgt": "bear3EP_RunrightRM",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_SwimIdleRM",
+      "motion_tgt": "bear3EP_HideRotR",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "bear3EP",
+      "motion_src": "bear3EP_HideRotR",
+      "motion_tgt": "bear3EP_RunrightRM",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act55",
+      "motion_tgt": "dragonQKS_act2",
+      "frame_tgt": 46
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act14",
+      "motion_tgt": "dragonQKS_act55",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act14",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act54",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 45
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act2",
+      "motion_tgt": "dragonQKS_act53",
+      "frame_tgt": 52
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act2",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act14",
+      "motion_tgt": "dragonQKS_act55",
+      "frame_tgt": 46
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act2",
+      "motion_tgt": "dragonQKS_act54",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act2",
+      "motion_tgt": "dragonQKS_act55",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act14",
+      "motion_tgt": "dragonQKS_act55",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle5",
+      "motion_tgt": "procySTEM_SleepLieSeat2",
+      "frame_tgt": 127
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Walk20",
+      "motion_tgt": "procySTEM_Idle5",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_WalkBack4",
+      "motion_tgt": "procySTEM_Idle5",
+      "frame_tgt": 33
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle11",
+      "motion_tgt": "procySTEM_Idle5",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle4",
+      "motion_tgt": "procySTEM_Idle11",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Walk24",
+      "motion_tgt": "procySTEM_Actions0",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Idle11",
+      "motion_tgt": "procySTEM_WalkBack4",
+      "frame_tgt": 31
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_Actions0",
+      "motion_tgt": "procySTEM_SleepLieSeat2",
+      "frame_tgt": 98
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_SleepLieSeat2",
+      "motion_tgt": "procySTEM_WalkBack4",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "procySTEM",
+      "motion_src": "procySTEM_WalkBack4",
+      "motion_tgt": "procySTEM_Actions0",
+      "frame_tgt": 60
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Attack2",
+      "motion_tgt": "bearVGG_Death0",
+      "frame_tgt": 79
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Death0",
+      "motion_tgt": "bearVGG_Idle3",
+      "frame_tgt": 66
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Fall2",
+      "motion_tgt": "bearVGG_Death0",
+      "frame_tgt": 1
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Death0",
+      "motion_tgt": "bearVGG_Fall0",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Turn3",
+      "motion_tgt": "bearVGG_Death0",
+      "frame_tgt": 91
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Fall0",
+      "motion_tgt": "bearVGG_Idle3",
+      "frame_tgt": 95
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Idle3",
+      "motion_tgt": "bearVGG_Turn3",
+      "frame_tgt": 6
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Fall0",
+      "motion_tgt": "bearVGG_Attack2",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Death0",
+      "motion_tgt": "bearVGG_Turn3",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "bearVGG",
+      "motion_src": "bearVGG_Attack2",
+      "motion_tgt": "bearVGG_Idle3",
+      "frame_tgt": 79
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_walkrightRM",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchright",
+      "motion_tgt": "foxZED_eat1",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchright",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_walkrightRM",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_eat1",
+      "motion_tgt": "foxZED_walkrightRM",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_Crouchright",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_eat1",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_walkrightRM",
+      "motion_tgt": "foxZED_Crouchbackleft",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_eat1",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "foxZED",
+      "motion_src": "foxZED_Crouchbackleft",
+      "motion_tgt": "foxZED_walkrightRM",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_death2",
+      "motion_tgt": "moose1DOG_Attack2",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_TrotleftRM",
+      "motion_tgt": "moose1DOG_hitfront",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_SwimbackrightRM",
+      "motion_tgt": "moose1DOG_SwimRotLeftRM",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_RunrightRM",
+      "motion_tgt": "moose1DOG_hitback",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_JumpFlyRM",
+      "motion_tgt": "moose1DOG_Attack3",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_WalkbackRM",
+      "motion_tgt": "moose1DOG_death2",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_Idle1",
+      "motion_tgt": "moose1DOG_hitback",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_Attack3",
+      "motion_tgt": "moose1DOG_RotateRightRM",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_Attack3",
+      "motion_tgt": "moose1DOG_SwimRotLeftRM",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "moose1DOG",
+      "motion_src": "moose1DOG_Idle1",
+      "motion_tgt": "moose1DOG_RotateRightRM",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_Attack3",
+      "motion_tgt": "deerFEL_RotateRightRM",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_RotateRightRM",
+      "motion_tgt": "deerFEL_FlyRM",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_WalkbackRM",
+      "motion_tgt": "deerFEL_death2",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_TrotrightRM",
+      "motion_tgt": "deerFEL_death2",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_Idle1",
+      "motion_tgt": "deerFEL_death2",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_TrotleftRM",
+      "motion_tgt": "deerFEL_Idle1",
+      "frame_tgt": 91
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_Idle1",
+      "motion_tgt": "deerFEL_RotateRightRM",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_RotateRightRM",
+      "motion_tgt": "deerFEL_Idle1",
+      "frame_tgt": 99
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_JumpTrotRM",
+      "motion_tgt": "deerFEL_TrotleftRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_Attack3",
+      "motion_tgt": "deerFEL_drink",
+      "frame_tgt": 52
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Swim1",
+      "motion_tgt": "bucksYJL_Run0",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Swim2",
+      "motion_tgt": "bucksYJL_Actions1",
+      "frame_tgt": 42
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Idle7",
+      "motion_tgt": "bucksYJL_Run0",
+      "frame_tgt": 15
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_Idle7",
+      "frame_tgt": 69
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Swim9",
+      "motion_tgt": "bucksYJL_Actions1",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_Idle7",
+      "frame_tgt": 60
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Idle7",
+      "motion_tgt": "bucksYJL_Swim9",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_DeathOpp4",
+      "motion_tgt": "bucksYJL_Swim9",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_DeathOpp4",
+      "motion_tgt": "bucksYJL_Swim9",
+      "frame_tgt": 0
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_Swim1",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 1
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 0
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 5
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_WalkhuntedRM",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_WalkhuntedRM",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 11
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_WalkhuntedRM",
+      "motion_tgt": "deerVMW_FlyIP",
+      "frame_tgt": 12
+    },
+    {
+      "animal": "deerVMW",
+      "motion_src": "deerVMW_FlyIP",
+      "motion_tgt": "deerVMW_WalkhuntedRM",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_SwimrightRM",
+      "motion_tgt": "moose45D_TrotleftRM",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_hate",
+      "motion_tgt": "moose45D_SwimforwardRM",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_WalkbackLRM",
+      "motion_tgt": "moose45D_hate",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_TrotleftRM",
+      "motion_tgt": "moose45D_SwimbackrightRM",
+      "frame_tgt": 13
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_WalkbackLRM",
+      "motion_tgt": "moose45D_Attack2",
+      "frame_tgt": 1
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_JumpFlyRM",
+      "motion_tgt": "moose45D_TrotleftRM",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_SwimforwardRM",
+      "motion_tgt": "moose45D_WalkbackLRM",
+      "frame_tgt": 29
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_WalkbackRM",
+      "motion_tgt": "moose45D_Attack2",
+      "frame_tgt": 25
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_WalkbackRM",
+      "motion_tgt": "moose45D_RotateleftRM",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "moose45D",
+      "motion_src": "moose45D_RotateleftRM",
+      "motion_tgt": "moose45D_SwimforwardRM",
+      "frame_tgt": 24
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_JumpFlyIP",
+      "motion_tgt": "moose6OK9_lie",
+      "frame_tgt": 94
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_Liesleep",
+      "motion_tgt": "moose6OK9_death1",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_Idle3",
+      "motion_tgt": "moose6OK9_Liesleep",
+      "frame_tgt": 57
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_SwimRotLeftRM",
+      "motion_tgt": "moose6OK9_RunrightRM",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_Attack2",
+      "motion_tgt": "moose6OK9_Idle2",
+      "frame_tgt": 1
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_hitsimple",
+      "motion_tgt": "moose6OK9_Liesleep",
+      "frame_tgt": 80
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_RotateL90RM",
+      "motion_tgt": "moose6OK9_RunrightRM",
+      "frame_tgt": 10
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_JumpFlyRM",
+      "motion_tgt": "moose6OK9_Attack2",
+      "frame_tgt": 34
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_RotateL90RM",
+      "motion_tgt": "moose6OK9_death1",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "moose6OK9",
+      "motion_src": "moose6OK9_Liesleep",
+      "motion_tgt": "moose6OK9_RotateL90RM",
+      "frame_tgt": 18
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RunleftRM",
+      "motion_tgt": "deerOMG_SwimIdle",
+      "frame_tgt": 22
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_death2",
+      "motion_tgt": "deerOMG_SwimIdle",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_SwimIdle",
+      "motion_tgt": "deerOMG_hide",
+      "frame_tgt": 88
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_JumpTrotRM",
+      "motion_tgt": "deerOMG_death2",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RunleftRM",
+      "motion_tgt": "deerOMG_RotateleftRM",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_JumpTrotRM",
+      "motion_tgt": "deerOMG_RotateleftRM",
+      "frame_tgt": 8
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_SwimIdle",
+      "motion_tgt": "deerOMG_JumpTrotRM",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RunleftRM",
+      "motion_tgt": "deerOMG_RotateleftRM",
+      "frame_tgt": 17
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_SwimIdle",
+      "motion_tgt": "deerOMG_RotateleftRM",
+      "frame_tgt": 4
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_JumpTrotRM",
+      "motion_tgt": "deerOMG_hide",
+      "frame_tgt": 101
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act23",
+      "motion_tgt": "dragonOF2_act11",
+      "frame_tgt": 14
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act57",
+      "motion_tgt": "dragonOF2_act11",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act57",
+      "motion_tgt": "dragonOF2_act23",
+      "frame_tgt": 28
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act30",
+      "motion_tgt": "dragonOF2_act11",
+      "frame_tgt": 25
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act57",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act30",
+      "motion_tgt": "dragonOF2_act23",
+      "frame_tgt": 59
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act23",
+      "frame_tgt": 79
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act30",
+      "motion_tgt": "dragonOF2_act23",
+      "frame_tgt": 34
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act23",
+      "motion_tgt": "dragonOF2_act30",
+      "frame_tgt": 9
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act30",
+      "frame_tgt": 2
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Trot2",
+      "motion_tgt": "rabbitJM6_Idle5",
+      "frame_tgt": 77
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Trot2",
+      "motion_tgt": "rabbitJM6_Damaged4",
+      "frame_tgt": 59
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Damaged4",
+      "motion_tgt": "rabbitJM6_Trot2",
+      "frame_tgt": 19
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Idle5",
+      "motion_tgt": "rabbitJM6_Trot2",
+      "frame_tgt": 16
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Actions3",
+      "motion_tgt": "rabbitJM6_Damaged4",
+      "frame_tgt": 63
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Trot2",
+      "motion_tgt": "rabbitJM6_Actions3",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Damaged4",
+      "motion_tgt": "rabbitJM6_Idle5",
+      "frame_tgt": 7
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Trot2",
+      "motion_tgt": "rabbitJM6_Damaged4",
+      "frame_tgt": 21
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Trot2",
+      "motion_tgt": "rabbitJM6_Damaged4",
+      "frame_tgt": 3
+    },
+    {
+      "animal": "rabbitJM6",
+      "motion_src": "rabbitJM6_Idle5",
+      "motion_tgt": "rabbitJM6_Damaged4",
+      "frame_tgt": 50
+    }
+  ]
+}
