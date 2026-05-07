@@ -194,7 +194,9 @@ class Dataset:
             rig_path = (
                 self.rigging_result_path / e['animal'] / e['motion_src'] / 'rig.npz'
             )
-            if not rig_path.exists():
+            # gb mode never reads rig.npz (gb_optimizer works off GB params),
+            # so don't fail on missing skeleton rigs in that mode.
+            if mode == 'skeleton' and not rig_path.exists():
                 missing.append(str(rig_path))
             self.items.append(Item(
                 animal       = e['animal'],
@@ -226,9 +228,12 @@ class Dataset:
 
     def __getitem__(self, idx: int) -> dict:
         item = self.items[idx]
+        # In gb mode the rig is never consumed; skip loading so the run doesn't
+        # depend on rig.npz files being present.
+        rigging_init = load_rigging(item.rig_path) if self.mode == 'skeleton' else None
         sample = {
             'item':         item,
-            'rigging_init': load_rigging(item.rig_path),
+            'rigging_init': rigging_init,
             'mesh_init':    load_frame(self.hdf5_path, item.hdf5_key_src, 0),
             'target_frame': load_frame(self.hdf5_path, item.hdf5_key_tgt, item.frame_tgt),
             'faces':        load_faces(self.hdf5_path, item.hdf5_key_tgt),

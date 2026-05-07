@@ -1,0 +1,36 @@
+{
+  "config": {
+    "mode": "gb",
+    "manifest_path": "data/pair_manifests/n25_k40_seed0.json",
+    "n_iters": 50,
+    "lr": 0.01
+  },
+  "summary": {
+    "per_motion_cd1": 0.3430241644382477,
+    "per_motion_cd2": 0.39737462997436523,
+    "cross_motion_cd1": 0.26443755626678467,
+    "cross_motion_cd2": 0.2990725040435791
+  },
+  "per_pair": {
+    "per_motion": [
+      {
+        "animal": "elephantLN0",
+        "motion_src": "elephantLN0_act4",
+        "motion_tgt": "elephantLN0_act4",
+        "frame_tgt": 531,
+        "cd1": 0.3430241644382477,
+        "cd2": 0.39737462997436523
+      }
+    ],
+    "cross_motion": [
+      {
+        "animal": "elephantLN0",
+        "motion_src": "elephantLN0_act3",
+        "motion_tgt": "elephantLN0_act4",
+        "frame_tgt": 467,
+        "cd1": 0.26443755626678467,
+        "cd2": 0.2990725040435791
+      }
+    ]
+  }
+}

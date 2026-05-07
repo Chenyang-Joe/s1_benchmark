@@ -1,0 +1,179 @@
+{
+  "config": {
+    "source_metrics": "results/gb_dt4d_no_r__n25_k40/gb/pair_metrics.json",
+    "threshold": 1.0,
+    "split": "val"
+  },
+  "per_motion": [
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_DeathOpp4",
+      "motion_tgt": "bucksYJL_DeathOpp4",
+      "frame_tgt": 74
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 63
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 62
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 61
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_DeathOpp4",
+      "motion_tgt": "bucksYJL_DeathOpp4",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act14",
+      "motion_tgt": "dragonQKS_act14",
+      "frame_tgt": 23
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_JumpTrotRM",
+      "motion_tgt": "deerFEL_JumpTrotRM",
+      "frame_tgt": 44
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act10",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 26
+    },
+    {
+      "animal": "deerFEL",
+      "motion_src": "deerFEL_JumpTrotRM",
+      "motion_tgt": "deerFEL_JumpTrotRM",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act30",
+      "motion_tgt": "dragonOF2_act30",
+      "frame_tgt": 93
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act30",
+      "motion_tgt": "dragonOF2_act30",
+      "frame_tgt": 81
+    }
+  ],
+  "cross_motion": [
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_DeathOpp4",
+      "frame_tgt": 70
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_DeathOpp4",
+      "frame_tgt": 62
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_DeathOpp4",
+      "frame_tgt": 43
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act54",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 45
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act53",
+      "motion_tgt": "dragonQKS_act14",
+      "frame_tgt": 20
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act55",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 32
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act55",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 30
+    },
+    {
+      "animal": "bucksYJL",
+      "motion_src": "bucksYJL_Actions1",
+      "motion_tgt": "bucksYJL_DeathOpp4",
+      "frame_tgt": 24
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_RunleftRM",
+      "motion_tgt": "deerOMG_JumpTrotRM",
+      "frame_tgt": 42
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act53",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 29
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_SwimIdle",
+      "motion_tgt": "deerOMG_JumpTrotRM",
+      "frame_tgt": 40
+    },
+    {
+      "animal": "dragonQKS",
+      "motion_src": "dragonQKS_act55",
+      "motion_tgt": "dragonQKS_act10",
+      "frame_tgt": 27
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act11",
+      "motion_tgt": "dragonOF2_act30",
+      "frame_tgt": 99
+    },
+    {
+      "animal": "deerOMG",
+      "motion_src": "deerOMG_SwimIdle",
+      "motion_tgt": "deerOMG_JumpTrotRM",
+      "frame_tgt": 35
+    },
+    {
+      "animal": "dragonOF2",
+      "motion_src": "dragonOF2_act57",
+      "motion_tgt": "dragonOF2_act30",
+      "frame_tgt": 94
+    }
+  ]
+}
